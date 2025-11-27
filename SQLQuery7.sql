@@ -1,0 +1,43 @@
+--90
+--Create Table OSZTALY
+--(
+--OsztalyID Int Primary Key,
+--Osztaly varchar(30) Unique Not Null
+--)
+--91
+--CREATE TABLE DOLGOZO
+--(
+--DolgozoID int Primary key,
+--Nev varchar(30) not null,
+--Szuldat date,
+--Nem varchar(2) Default 'f' Check (Nem in ('f','n')),
+--Fizetes int check (Fizetes>200000),
+--Jutalom AS Fizetes*0.1,
+--OsztalyID int  REFERENCES OSZTALY(OsztalyID)
+--)
+--92
+--Create Table KULCSPROBA
+--(
+--mezo1 varchar(20) PRIMARY key,
+--mezo2 int primary key,
+--mezo3 int
+--)constrainnal létre hozni
+--93
+--Alter TABLE OSZTALY
+--add Osztvez int
+--94 ??
+--ALTER TABLE OSZTALY
+--ALTER COLUMN Osztvez int REFERENCES DOLGOZO(DolgozoID)
+--95
+--Alter TABLE OSZTALY
+--add Osztvez2 int REFERENCES DOLGOZO(DolgozoID)
+--96?
+--97
+--ALTER tAblE DOLGOZO
+--Alter columN nev varchar(60)
+--98
+--UPDATE szgk
+--SET rendszam = 'RRR111'
+--WHERE rendszam='GHL793';
+--99
+--DELETE FROM szgk WHERE rendszam='RRR111';
